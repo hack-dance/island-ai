@@ -41,7 +41,8 @@ Island AI is a collection of low-level utilities and high-level tools for handli
 
 `schema-stream` now lives in the standalone
 [`hack-dance/schema-stream`](https://github.com/hack-dance/schema-stream) repository. Its source,
-documentation, tests, and releases are maintained there. The npm package name remains
+[documentation](https://schema.stream), tests, and releases are maintained there.
+The npm package name remains
 [`schema-stream`](https://www.npmjs.com/package/schema-stream).
 
 ### 2. zod-stream
